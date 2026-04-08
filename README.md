@@ -31,6 +31,8 @@ docker build -t provision-api .
 docker run -p 3001:3001 -e API_KEY=my-secret provision-api
 ```
 
+Copy `.env.example` to `.env` for local development and replace placeholder values as needed.
+
 ## API
 
 All endpoints require `x-api-key`, except `/api/health`.
